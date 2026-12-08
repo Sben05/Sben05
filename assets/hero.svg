@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 292" width="1200" height="292" role="img" aria-labelledby="title description">
+  <title id="title">Shreeni Bendre / Autonomous systems, AI, and optimization</title>
+  <desc id="description">A futuristic dark technical banner with a cyan engineering drawing of an articulated robotic arm.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060A14"/><stop offset="1" stop-color="#101C2C"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#193C4B"/><stop offset="1" stop-color="#0B1B2A"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#0E7686" stop-opacity=".24"/><stop offset="1" stop-color="#0E7686" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#70AFBB" stroke-opacity=".12" stroke-width="1"/></pattern>
+    <clipPath id="round"><rect width="1200" height="292" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="292" fill="url(#bg)"/>
+    <ellipse cx="965" cy="150" rx="410" ry="270" fill="url(#glow)"/>
+    <path d="M688 0H1200V292H688Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#6CE5E8" stroke-opacity=".14">
+      <circle cx="956" cy="145" r="126"/><circle cx="956" cy="145" r="100" stroke-dasharray="3 6"/><circle cx="956" cy="145" r="72"/>
+      <path d="M956 8V282M718 145H1190" stroke-dasharray="3 7"/>
+      <path d="M710 39H1173M710 253H1173"/>
+    </g>
+    <path d="M26 66V26H66M1134 26H1174V66M26 226V266H66M1134 266H1174V226" fill="none" stroke="#3E7D89" stroke-width="1.5"/>
+    <path d="M52 58H110M52 237H288" stroke="#6CE5E8" stroke-width="2"/>
+    <g font-family="Consolas, Liberation Mono, monospace">
+      <circle cx="60" cy="42" r="3.5" fill="#6CE5E8"><animate attributeName="opacity" values="1;.35;1" dur="2.8s" repeatCount="indefinite"/></circle>
+      <text x="73" y="46" font-size="12" letter-spacing="2.3" fill="#6CE5E8">SYSTEM ONLINE</text>
+      <text x="52" y="166" font-size="16" letter-spacing="3.5" fill="#B6D3DB">SHREENIKET BENDRE</text>
+      <text x="53" y="200" font-size="17" letter-spacing="1.6" fill="#6CE5E8">AUTONOMOUS SYSTEMS / AI / OPTIMIZATION</text>
+      <text x="53" y="258" font-size="12" letter-spacing="1" fill="#7894A1">NORTHWESTERN UNIVERSITY  /  CHICAGO</text>
+      <text x="1156" y="46" text-anchor="end" font-size="10.5" letter-spacing="1.1" fill="#91BEC7">FIG. 01  //  MANIPULATOR</text>
+      <text x="1156" y="258" text-anchor="end" font-size="10.5" letter-spacing="1.2" fill="#91BEC7">ROBOTICS + INTELLIGENCE</text>
+    </g>
+    <text x="48" y="137" fill="#F2F7FC" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="800" letter-spacing="-3">SHREENI<tspan fill="#6CE5E8">.</tspan></text>
+    <path d="M662 39V253" stroke="#284454" stroke-dasharray="3 7"/>
+    <!-- Robot arm: fixed base, articulated links, joints, wrist and gripper -->
+    <g stroke-linecap="round" stroke-linejoin="round">
+      <!-- Base assembly -->
+      <path d="M886 239L919 228H998L1031 239V246H886Z" fill="#0D202D" stroke="#6CE5E8" stroke-width="1.4"/>
+      <rect x="921" y="210" width="76" height="18" rx="3" fill="url(#metal)" stroke="#8AD4DA" stroke-width="1.5"/>
+      <path d="M929 210L937 190H980L989 210Z" fill="url(#metal)" stroke="#6CE5E8" stroke-width="1.5"/>
+      <path d="M931 219H987M909 239H1008" stroke="#477887" stroke-width="1"/>
+      <!-- Upper arm and forearm, geometric technical outlines -->
+      <path d="M944 187L827 118L839 93L859 95L974 163Z" stroke="#6CE5E8" stroke-width="2" fill="url(#metal)"/>
+      <path d="M946 173L848 109" stroke="#BCEBEE" stroke-opacity=".65" stroke-width="1.8"/>
+      <path d="M845 90L996 61L1007 82L1001 94L853 120Z" stroke="#6CE5E8" stroke-width="2" fill="url(#metal)"/>
+      <path d="M865 102L991 76" stroke="#BCEBEE" stroke-width="1.7" stroke-opacity=".8"/>
+      <path d="M873 110L983 89" stroke="#386877" stroke-width="1.2" stroke-dasharray="4 5"/>
+      <!-- Rotational joints -->
+      <g fill="#0A1725" stroke="#6CE5E8" stroke-width="2">
+        <circle cx="958" cy="178" r="22"/><circle cx="845" cy="106" r="19"/><circle cx="1004" cy="78" r="15"/>
+      </g>
+      <g fill="none" stroke="#4A98A6" stroke-width="1.2"><circle cx="958" cy="178" r="15"/><circle cx="845" cy="106" r="12"/><circle cx="1004" cy="78" r="9"/></g>
+      <g stroke="#B9F6F5" stroke-width="1.7"><path d="M951 178H965M958 171V185M839 106H851M845 100V112M1000 78H1008M1004 74V82"/></g>
+      <!-- Wrist and parallel gripper -->
+      <path d="M1017 72L1045 75L1054 89L1044 99L1017 85Z" fill="url(#metal)" stroke="#6CE5E8" stroke-width="1.7"/>
+      <path d="M1048 81L1068 70L1087 81L1084 89L1068 81L1059 88M1052 94L1068 107L1090 98L1086 90L1069 97L1060 89" fill="#0A1725" stroke="#A7E8EA" stroke-width="1.6"/>
+      <g stroke="#7FE9EB" stroke-opacity=".65" stroke-width="1" fill="none"><path d="M1098 90H1128M1113 75V105"/><circle cx="1113" cy="90" r="11" stroke-dasharray="2 3"/></g>
+    </g>
+    <!-- Fine callouts: readable even without animation -->
+    <g font-family="Consolas, Liberation Mono, monospace" font-size="10.5" letter-spacing=".6" fill="#8FBFC8" stroke="#508E99" stroke-width="1" stroke-linecap="round">
+      <path d="M828 105H766L746 85H704" fill="none"/><circle cx="828" cy="105" r="2" fill="#6CE5E8" stroke="none"/><text x="705" y="79" stroke="none">J2 / ELBOW</text>
+      <path d="M980 178H1086L1104 161H1157" fill="none"/><circle cx="980" cy="178" r="2" fill="#6CE5E8" stroke="none"/><text x="1157" y="155" text-anchor="end" stroke="none">J1 / SHOULDER</text>
+      <path d="M1016 65L1036 52H1081" fill="none"/><text x="1082" y="56" stroke="none">J3</text>
+    </g>
+    <!-- Subtle animated scan, no JavaScript and static artwork remains complete -->
+    <path d="M709 0V292" stroke="#6CE5E8" stroke-opacity=".22" stroke-width="1.5">
+      <animate attributeName="d" values="M709 0V292;M1180 0V292;M709 0V292" dur="14s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="290.5" rx="17" fill="none" stroke="#234654" stroke-width="1.5"/>
+</svg>
